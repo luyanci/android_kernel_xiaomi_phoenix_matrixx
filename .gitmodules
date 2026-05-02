@@ -2,3 +2,6 @@
 	path = KernelSU
 	url = https://github.com/ReSukiSU/ReSukiSU
 	branch = main
+[submodule "Anykernel3"]
+	path = Anykernel3
+	url = https://github.com/luyanci/Anykernel3
